@@ -1,0 +1,3 @@
+A tangent vector field $w$ defined along a [[Regularly Parameterized Curve]] $\alpha$ lying in a surface $S$ is parallel if the [[Covariant Derivative]] $\frac{Dw}{dt} = 0$ for every $t \in I$. This means that the component of the derivative of $w$ which lies in the [[Tangent Plane]] does not change along $\alpha$.
+
+The parallel transport of a vector $w_0$ along a given curve $\alpha$ is the vector field $w$ that is parallel along $\alpha$ with $w_0$ as the initial condition. By existence theory of ODEs, a parallel transport exists for any specified $w_0$ and $\alpha$. The parallel transport at a point $t_1 \in I$ is given by $w(t_1)$.

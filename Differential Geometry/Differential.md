@@ -9,4 +9,4 @@ When applied to surfaces, it takes vectors in a parameterization, to the vector 
 This leads to the conclusion that the differential is an operator which multiplies a vector by the [[Jacobian]] matrix of $F$ at $p$.
 
 
-A related definition: $p \in U$ is a critical point of $F$ if the differential, $dF_p$ is not a surjective mapping. The image $F(p) \in \mathbb{R}^m$ of a critical point is a critical value of $F$. A point of $\mathbb{R}^m$ which is not a critical value is called a regular value of $F$.
+A related definition: $p \in U$ is a critical point of $F$ if the differential, $dF_p$ is not a surjective mapping. The image $F(p) \in \mathbb{R}^m$ of a critical point is a critical value of $F$. A point of $\mathbb{R}^m$ which is not a critical value is called a regular value of $F$. Note this definition only applies for surface parameterization when the codomain considered is the tangent space of the surface and not $\mathbb{R}^3$.

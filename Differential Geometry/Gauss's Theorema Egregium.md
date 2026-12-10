@@ -1,0 +1,5 @@
+This theorem states the the Gaussian Curvature $K$ of a surface $S$, given in [[Gaussian and Mean Curvature]], is invariant under local [[Isometries]]. This means that $K$, originally defined in terms of the [[Second Fundamental Form]], can be fully described by the [[First Fundamental Form]] using the [[Christoffel Symbols]] in Gauss's Formula:
+$$
+(\Gamma_{12}^2)_u - (\Gamma_{11}^2)_v + \Gamma_{12}^1\Gamma_{11}^2 + \Gamma_{12}^2\Gamma_{12}^2 - \Gamma_{11}^2\Gamma_{22}^2 - \Gamma_{11}^1\Gamma_{12}^2 = -EK
+$$
+This principle leads to the Bonnet Theorem, which states that if two surfaces satisfy the Gauss Formula and both have identical [[First Fundamental Form]] and [[Second Fundamental Form]] then there exists a translation and linear orthogonal transformation (rotation/reflection) to go from one surface to the other.
