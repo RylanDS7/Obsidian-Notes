@@ -1,0 +1,1 @@
+Any two [[Regular Surfaces]] with the same constant Gaussian curvature $K$ ([[Gaussian and Mean Curvature]]) are local [[Isometries]], and so a mapping exists where the [[First Fundamental Form]] is conserved.

@@ -1,4 +1,4 @@
-The [[Differential]], $dN_p : T_p(S) \rightarrow T_p(S)$ is a self-adjoint linear map, meaning $\langle dN_p(w_1), w_2\rangle = \langle w1, dN_p(w_2)\rangle$ which allows for the definition of a quadratic form $Q$ in $T_p(S)$, given by $Q = \langle dN_p(v), v\rangle$, $v \in T_p(S)$. This quadratic form is used to define the second fundamental form of $S$ at $p$ by
+The [[Differential]] of the [[Gauss Map]], $dN_p : T_p(S) \rightarrow T_p(S)$ is a self-adjoint linear map, meaning $\langle dN_p(w_1), w_2\rangle = \langle w1, dN_p(w_2)\rangle$ which allows for the definition of a quadratic form $Q$ in $T_p(S)$, given by $Q = \langle dN_p(v), v\rangle$, $v \in T_p(S)$. This quadratic form is used to define the second fundamental form of $S$ at $p$ by
 $$
 \mathbf{II}_p(v) = -\langle dN_p(v), v\rangle
 $$
