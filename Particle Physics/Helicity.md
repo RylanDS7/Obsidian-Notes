@@ -1,4 +1,4 @@
-Helicity is defined as the component of a particle's spin along it's direction of motion. The helicity operator is essentially a projection of the momentum operator onto the [[Pauli Matricies]] (spin operator matrices in each direction):
+Helicity is defined as the component of a particle's spin along it's direction of motion. The helicity operator is essentially a projection of the momentum operator onto the [[Pauli Matricies]] ([[Spin]] operator matrices in each direction):
 $$
 \hat{h} = \frac{\hat{S}\cdot\hat{p}}{|\hat{S}||\hat{p}|}
 $$
