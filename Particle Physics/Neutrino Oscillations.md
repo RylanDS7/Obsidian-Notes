@@ -1,4 +1,4 @@
-[[Neutrinos]] are typically understood as having weak eigenstates corresponding to the lepton generation they interact with. Neutrinos interact and are produced via their weak eigenstates, so we only observe them in these states.
+[[Neutrinos]] are typically understood as having weak eigenstates corresponding to the lepton generation they interact with from the [[Weak Interaction]]. Neutrinos interact and are produced via their weak eigenstates, so we only observe them in these states.
 However, neutrinos propagate through space via their mass eigenstates, denoted $\nu_1, \nu_2, \nu_3$. The weak eigenstates are taken to be a superposition of the mass eigenstates. The mass eigenstates propagate as plane waves according the free particle $\hat{H}$ ([[The Hamiltonian Operator]]). The mixing of these eigenstates from the time-evolution produces neutrino oscillations.
 
 For 2 flavor oscillations, a neutrino is produced in the pure $\nu_e$ state:
