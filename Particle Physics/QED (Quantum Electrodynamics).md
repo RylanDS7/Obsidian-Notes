@@ -4,7 +4,7 @@ To evaluate the matrix element (and ultimately the [[Interaction Cross Section]]
 
  - Each internal line (virtual photon) gets a propagator factor
  - Each external spin 1/2 particle gets a corresponding Dirac spinor (given by the solutions to the [[Dirac Equation]])
- - Each vertex gets a QED vertex factor. When multiplying the particle currents the adjoint spinor must be put first (outgoing particle or incoming anti-particle.
+ - Each vertex gets a QED vertex factor. When multiplying the particle currents the adjoint spinor must be put first (outgoing particle or incoming anti-particle).
 
 The product of all these factor assembled in the correct way will be equal to $-i \mathcal{M}$.
 
@@ -23,4 +23,4 @@ $$
 $$
 In the relativistic limit, $E >> m$ the only currents that survive for an annihilation process have RL or LR helicities, meaning there are only 4 combinations to sum over. For a scattering process, the only currents that survive have RR or LL helicity,
 
-When not in the relativistic limit, there is a deeper symmetry that describes this principle, using the eigenstates of [[Chirality]]. For the chirality eigenstates, the only non-zero currents will always have the same eigenvalue on either side. This means that chirality is a good quantum number as is conserved at QED interaction vertices.
+When not in the relativistic limit, there is a deeper symmetry that describes this principle, using the eigenstates of [[Chirality]]. For the chirality eigenstates, the only non-zero currents will always have the same eigenvalue on either side. This means that chirality is a good quantum number as it is conserved at QED interaction vertices.

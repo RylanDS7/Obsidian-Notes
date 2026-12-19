@@ -6,7 +6,7 @@ For a given interaction, there are usually infinite Feynman Diagrams that can be
 
 In a Feynman Diagram, all intermediate particles can be considered "virtual" in the sense that they are not observable. This means that it is possible for these particles to exist "off mass shell" which means that $E^2 \neq |\vec{p}|^2 + m^2$ is allowed.
 
-Feynman Diagrams can be "space-like" which is called the t-channel. This happens when the momentum transfer four vector magnitude $q^2 = (p_1 - p_3)^2 < 0$ meaning $(\vec{p_1}-\vec{p_1})^2 > (E_1 - E_3)^2$ so the momentum transferred is more than the energy transferred.
+Feynman Diagrams can be "space-like" which is called the t-channel. This happens when the momentum transfer four vector magnitude $q^2 = (p_1 - p_3)^2 < 0$ meaning $(\vec{p_1}-\vec{p_3})^2 > (E_1 - E_3)^2$ so the momentum transferred is more than the energy transferred.
 The opposite, "time-like" diagrams, called s-channel, occurs when $q^2 > 0$ so the momentum transferred is less than the energy transferred, which is usually a decay interaction.
 
 ![[Pasted image 20261110130636.png]]
